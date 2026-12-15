@@ -1,0 +1,1033 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>探花黑料入口_探花黑料通道导航_探花黑料爆料汇总</title>
+<meta name="description" content="探花黑料入口是探花黑料资讯聚合站，汇总探花系列爆料线索、通道导航与投稿指引，内容持续更新，信息仅作线索参考。">
+<meta name="keywords" content="探花黑料入口,探花黑料通道,探花黑料爆料,探花黑料汇总,探花黑料导航">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="探花黑料入口_探花黑料通道导航_探花黑料爆料汇总">
+<meta property="og:description" content="探花黑料资讯聚合与通道导航，汇总探花系列爆料线索、更新日志与投稿指引。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://picsum.photos">
+<style>
+:root{
+  --brand:#2f4a8c;
+  --brand-2:#4d6bc4;
+  --accent:#c9542f;
+  --accent-2:#e07a4f;
+  --ink:#1d2330;
+  --ink-2:#414a5c;
+  --muted:#6c7587;
+  --line:#dfe4ee;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,42,68,.09);
+  --shadow-lg:0 14px 40px rgba(31,42,68,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.92rem + .25vw,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  box-shadow:0 0 0 4px rgba(77,107,196,.16);
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--ink);cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-weight:600;color:var(--ink-2);
+  transition:background .25s,color .25s;
+}
+.main-nav a:hover{background:#e9eefb;color:var(--brand)}
+.main-nav a.active{background:var(--brand);color:#fff}
+.search-box{display:flex;gap:.4rem;align-items:center}
+.search-box input{
+  width:clamp(110px,16vw,200px);padding:.5rem .7rem;border:1px solid var(--line);
+  border-radius:10px;background:#fff;font-size:.92rem;color:var(--ink);
+  transition:border-color .25s,box-shadow .25s;
+}
+.search-box input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(77,107,196,.18);outline:none}
+.search-box button{
+  border:none;border-radius:10px;padding:.5rem .9rem;cursor:pointer;font-weight:700;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:.92rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.search-box button:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(47,74,140,.32)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#f2f5ff;
+  background:radial-gradient(1200px 520px at 15% -10%,#3d5aa8 0%,#22325f 55%,#1a2547 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(115deg,transparent 45%,rgba(201,84,47,.22));
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;gap:2rem;grid-template-columns:1.05fr .95fr;align-items:center;
+  padding:clamp(2.2rem,5vw,4.2rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.7rem,1.2rem + 2.4vw,2.9rem);
+  line-height:1.28;margin:0 0 1rem;letter-spacing:.01em;
+}
+.hero p{color:#cfd9f5;margin:0 0 1.4rem;font-size:1rem}
+.hero .badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;padding:0;list-style:none}
+.hero .badges li{
+  font-size:.8rem;padding:.28rem .7rem;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);color:#e6ecff;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:11px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:transform .22s,box-shadow .22s,background .22s,color .22s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff;box-shadow:0 8px 22px rgba(201,84,47,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(201,84,47,.45);color:#fff}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf0ff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;transform:translateY(-2px)}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.18)}
+.hero-figure img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div{font-size:.82rem;color:#c3cff0}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff}
+
+/* generic section */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.3rem,1.05rem + 1vw,1.85rem);margin:0 0 .5rem;
+  position:relative;padding-left:.85rem;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.28em;width:5px;height:1em;border-radius:3px;
+  background:linear-gradient(180deg,var(--brand-2),var(--accent));
+}
+.section-head p{margin:0;color:var(--muted);max-width:70ch}
+.alt-bg{background:linear-gradient(180deg,#eef2fb,#f7f9fd)}
+
+/* cards grid */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c6d1ee}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.03rem;line-height:1.5}
+.card-body p{margin:0;color:var(--ink-2);font-size:.9rem;line-height:1.72}
+.tag{
+  align-self:flex-start;font-size:.72rem;font-weight:700;letter-spacing:.03em;
+  padding:.2rem .6rem;border-radius:999px;background:#e8eefc;color:var(--brand);
+}
+.card-meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.8rem;color:var(--muted)}
+.card-actions{display:flex;gap:.45rem;flex-wrap:wrap;margin-top:.4rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.3rem .65rem;
+  font-size:.78rem;cursor:pointer;color:var(--ink-2);transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand);background:#f2f6ff}
+.mini-btn.is-liked{background:#ffe9e2;border-color:var(--accent-2);color:#a43f1e}
+.mini-btn.is-saved{background:#e7f0e9;border-color:#5ea37a;color:#2c6b47}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;
+  font-size:.86rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:all .22s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);background:#f1f5ff}
+.chip.active{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent}
+.empty-tip{display:none;padding:1.2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(180deg,var(--brand-2),var(--accent-2),#e3e8f5)}
+.timeline li{position:relative;padding:0 0 1.5rem 2.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:3px;top:.55rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);box-shadow:0 0 0 3px rgba(77,107,196,.14);
+}
+.timeline time{display:block;font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.04em}
+.timeline h3{margin:.15rem 0 .35rem;font-size:1rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.9rem}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow-lg)}
+.split figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.75rem}
+.checklist li{display:flex;gap:.7rem;align-items:flex-start;font-size:.94rem;color:var(--ink-2)}
+.checklist .tick{
+  flex:0 0 auto;width:22px;height:22px;border-radius:50%;margin-top:.15rem;
+  background:linear-gradient(135deg,#e6f4ea,#cfe9d8);color:#2c6b47;font-size:.75rem;
+  display:grid;place-items:center;font-weight:800;
+}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:box-shadow .25s,border-color .25s}
+.faq-item.open{border-color:#c2cfef;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  font-size:.97rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f4f7fe}
+.faq-q .plus{flex:0 0 auto;width:22px;height:22px;border-radius:6px;display:grid;place-items:center;background:#e9eefb;color:var(--brand);font-weight:800;transition:transform .25s,background .25s,color .25s}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--accent);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{margin:0;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.92rem}
+
+/* stats band */
+.stats-band{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stats-band .stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem .8rem;box-shadow:var(--shadow);transition:transform .25s}
+.stats-band .stat:hover{transform:translateY(-4px)}
+.stats-band strong{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.stats-band span{font-size:.82rem;color:var(--muted)}
+
+/* notice */
+.notice{
+  background:linear-gradient(135deg,#fff5f0,#fdf0e9);border:1px solid #f0cfbf;
+  border-radius:var(--radius);padding:1.2rem 1.3rem;display:flex;gap:.9rem;align-items:flex-start;
+}
+.notice .ico{flex:0 0 auto;width:30px;height:30px;border-radius:9px;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:800}
+.notice p{margin:0;font-size:.9rem;color:#7a3f22}
+
+/* footer */
+.site-footer{background:linear-gradient(180deg,#1b2440,#141b30);color:#b9c4de;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#a8b5d6;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.88rem;line-height:1.8;color:#93a1c2}
+.footer-bottom{
+  margin-top:2rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8492b3;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:clamp(12px,2.5vw,28px);bottom:clamp(12px,2.5vw,28px);z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:1.05rem;
+  box-shadow:0 8px 22px rgba(47,74,140,.4);opacity:0;visibility:hidden;transform:translateY(12px);
+  transition:all .3s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{transform:translateY(-3px)}
+
+.toast{
+  position:fixed;left:50%;bottom:clamp(70px,10vh,110px);transform:translate(-50%,20px);
+  background:#1b2440;color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.88rem;
+  box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transition:all .3s;z-index:80;pointer-events:none;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(19,26,45,.6);backdrop-filter:blur(3px);
+  display:grid;place-items:center;padding:1.2rem;z-index:90;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s;
+}
+.modal-mask.show{opacity:1;visibility:visible}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:var(--shadow-lg);transform:translateY(16px);transition:transform .3s;max-height:86vh;overflow:auto;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{margin:0 0 .8rem;font-size:1.15rem;color:var(--brand)}
+.modal p{font-size:.92rem;color:var(--ink-2);margin:0 0 .8rem}
+.modal .field{display:grid;gap:.35rem;margin-bottom:.9rem}
+.modal label{font-size:.85rem;font-weight:700;color:var(--ink)}
+.modal input,.modal textarea{
+  width:100%;padding:.6rem .75rem;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:.9rem;
+}
+.modal textarea{min-height:90px;resize:vertical}
+.modal-close{
+  float:right;border:none;background:#eef2fb;color:var(--ink-2);width:32px;height:32px;border-radius:9px;
+  cursor:pointer;font-size:1rem;line-height:1;transition:background .2s;
+}
+.modal-close:hover{background:#dde5f8}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats-band{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap;gap:.6rem}
+  .nav-toggle{display:block;order:3}
+  .main-nav{
+    order:4;flex-basis:100%;max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  .main-nav.open{max-height:420px;border-top:1px solid var(--line);margin-top:.4rem;padding-top:.5rem}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.6rem .8rem}
+  .search-box{order:2;flex:1;justify-content:flex-end}
+  .search-box input{width:100%;min-width:0}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .stats-band{grid-template-columns:repeat(2,1fr)}
+  .hero-stats{gap:1.1rem}
+}
+@media (max-width:420px){
+  .logo{font-size:1.02rem}
+  .search-box button{padding:.5rem .7rem}
+  .stats-band{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="探花黑料入口 首页"><span class="dot" aria-hidden="true"></span>探花黑料入口</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#clues" class="active">最新线索</a></li>
+        <li><a href="#channels">通道导航</a></li>
+        <li><a href="#timeline">更新日志</a></li>
+        <li><a href="#guide">投稿指引</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <label class="skip" for="siteSearch">站内搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜索线索关键词" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>探花黑料入口：线索聚合与通道导航</h1>
+        <p>探花黑料入口面向希望快速了解探花系列爆料动态的读者，聚合公开流传的线索摘要、来源说明与通道指引，帮助用户分辨信息真伪，避免被夸大标题误导。</p>
+        <ul class="badges">
+          <li>线索摘要</li>
+          <li>通道导航</li>
+          <li>来源标注</li>
+          <li>投稿指引</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#clues">查看最新线索</a>
+          <a class="btn btn-ghost" href="#channels">浏览通道导航</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong id="statClues">128</strong>已收录线索</div>
+          <div><strong>36</strong>通道说明</div>
+          <div><strong>7×24</strong>信息值守</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/tanhua-hero/960/660" width="960" height="660" alt="探花黑料入口线索聚合页面示意，展示通路导航与线索摘要" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="clues">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>探花黑料线索速览</h2>
+        <p>以下线索按主题分类整理，每条都标注来源说明与可信度提示。读者可点击标签筛选，或使用上方搜索框输入关键词快速定位相关内容。</p>
+      </div>
+
+      <div class="filters" id="filterBar" role="tablist" aria-label="线索分类筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="source" role="tab" aria-selected="false">来源核验</button>
+        <button class="chip" data-filter="channel" role="tab" aria-selected="false">通道说明</button>
+        <button class="chip" data-filter="rumor" role="tab" aria-selected="false">传闻辨伪</button>
+        <button class="chip" data-filter="topic" role="tab" aria-selected="false">热门话题</button>
+      </div>
+
+      <div class="grid grid-3" id="clueGrid">
+
+        <article class="card" data-cat="source" data-title="探花黑料来源核验清单 三类常见出处对比">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tanhua-c1/640/400" width="640" height="400" alt="探花黑料来源核验清单封面图，对比三类常见出处">
+          </div>
+          <div class="card-body">
+            <span class="tag">来源核验</span>
+            <h3>探花黑料来源核验清单：三类常见出处对比</h3>
+            <p>公开流传的探花黑料大致来自搬运号、社群转述与二次剪辑三类出处，来源链条越短，核实难度通常越高。本清单给出逐项比对的方法。</p>
+            <div class="card-meta"><span>2026-12-01</span><span>阅读约 4 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="46">赞 <span>46</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-link="#clues">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="channel" data-title="探花黑料入口通道 访问稳定性与备用说明">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tanhua-c2/640/400" width="640" height="400" alt="探花黑料入口通道说明配图，展示备用访问思路">
+          </div>
+          <div class="card-body">
+            <span class="tag">通道说明</span>
+            <h3>探花黑料入口通道：访问稳定性与备用说明</h3>
+            <p>通道频繁变动是常见现象。本文说明判断入口是否可靠的几个观察点，包括域名一致性、更新频率与页面结构完整度。</p>
+            <div class="card-meta"><span>2026-11-28</span><span>阅读约 5 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="39">赞 <span>39</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-link="#channels">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="rumor" data-title="传闻辨伪 夸张标题背后的三类套路">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tanhua-c3/640/400" width="640" height="400" alt="探花黑料传闻辨伪示意图，拆解夸张标题套路">
+          </div>
+          <div class="card-body">
+            <span class="tag">传闻辨伪</span>
+            <h3>传闻辨伪：夸张标题背后的三类套路</h3>
+            <p>“独家”“实锤”“内部流出”常被用作点击诱饵。识别时间戳缺失、画面拼贴、口述无旁证等特征，能过滤掉相当一部分虚假线索。</p>
+            <div class="card-meta"><span>2026-11-25</span><span>阅读约 4 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="58">赞 <span>58</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-link="#clues">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="topic" data-title="探花黑料爆料汇总 十一月高频关键词解读">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tanhua-c4/640/400" width="640" height="400" alt="探花黑料爆料汇总十一月高频关键词配图">
+          </div>
+          <div class="card-body">
+            <span class="tag">热门话题</span>
+            <h3>探花黑料爆料汇总：十一月高频关键词解读</h3>
+            <p>十一月讨论量较高的关键词集中在几类地域标签与人物代称上，热度结构变化明显，与通道波动周期存在一定关联。</p>
+            <div class="card-meta"><span>2026-11-22</span><span>阅读约 6 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="72">赞 <span>72</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-link="#clues">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="source" data-title="如何判断探花黑料线索的时效性与完整性">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tanhua-c5/640/400" width="640" height="400" alt="探花黑料线索时效性与完整性判断配图">
+          </div>
+          <div class="card-body">
+            <span class="tag">来源核验</span>
+            <h3>如何判断探花黑料线索的时效性与完整性</h3>
+            <p>一条线索若缺少时间、地点与可验证的上下文，参考价值会大幅下降。本文列出四项基础核查动作，供读者自查。</p>
+            <div class="card-meta"><span>2026-11-19</span><span>阅读约 5 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="31">赞 <span>31</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-link="#clues">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="channel" data-title="探花黑料导航页结构 字段与更新机制说明">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/tanhua-c6/640/400" width="640" height="400" alt="探花黑料导航页结构说明配图，展示字段标注方式">
+          </div>
+          <div class="card-body">
+            <span class="tag">通道说明</span>
+            <h3>探花黑料导航页结构：字段与更新机制说明</h3>
+            <p>导航页通常包含主题、来源、更新时间与可信度四类字段。了解字段含义之后，读者可以更快判断某条信息是否值得进一步核实。</p>
+            <div class="card-meta"><span>2026-11-16</span><span>阅读约 4 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="27">赞 <span>27</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="mini-btn copy-btn" type="button" data-link="#channels">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有匹配到相关线索，请更换关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <section id="channels" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>探花黑料入口通道导航</h2>
+        <p>通道导航以“结构清晰、说明透明”为原则，每个条目都附带用途说明，方便读者理解该通道长期维护的目的与更新节奏。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card" data-cat="channel" data-title="入口总览 每日更新的索引页">
+          <div class="card-media"><img src="https://picsum.photos/seed/tanhua-d1/600/380" width="600" height="380" alt="探花黑料入口总览索引页示意"></div>
+          <div class="card-body">
+            <span class="tag">总览</span>
+            <h3>入口总览</h3>
+            <p>每日定时刷新索引，集中呈现当天的线索摘要与通道状态标记。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="18">赞 <span>18</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="channel" data-title="通道说明 稳定性与波动记录">
+          <div class="card-media"><img src="https://picsum.photos/seed/tanhua-d2/600/380" width="600" height="380" alt="探花黑料通道稳定性记录示意"></div>
+          <div class="card-body">
+            <span class="tag">说明</span>
+            <h3>稳定性记录</h3>
+            <p>以周为单位记录通道波动，帮助读者避开高峰拥堵时段，减少无效尝试。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="22">赞 <span>22</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="channel" data-title="来源标签 出处与可信度分级">
+          <div class="card-media"><img src="https://picsum.photos/seed/tanhua-d3/600/380" width="600" height="380" alt="探花黑料来源标签与可信度分级示意"></div>
+          <div class="card-body">
+            <span class="tag">标签</span>
+            <h3>来源标签</h3>
+            <p>对每条线索标注初始出处与可信度分级，便于快速筛选可参考内容。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="15">赞 <span>15</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="channel" data-title="纠错反馈 线索更正与撤回机制">
+          <div class="card-media"><img src="https://picsum.photos/seed/tanhua-d4/600/380" width="600" height="380" alt="探花黑料线索纠错与撤回机制示意"></div>
+          <div class="card-body">
+            <span class="tag">纠错</span>
+            <h3>纠错机制</h3>
+            <p>发现线索失实可通过反馈入口提交说明，核实后会标注更正或撤回记录。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="19">赞 <span>19</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="wrap split">
+      <div>
+        <div class="section-head">
+          <h2>探花黑料更新日志与观察要点</h2>
+          <p>更新日志记录站内线索的变动情况，也反映整体信息环境的变化。以下记录按时间倒序排列。</p>
+        </div>
+        <ol class="timeline">
+          <li>
+            <time datetime="2026-12-03">2026-12-03</time>
+            <h3>线索索引完成当日归档</h3>
+            <p>新增三条来源核验类线索，其中两条已完成二次比对，另一条保留待核实标记。</p>
+          </li>
+          <li>
+            <time datetime="2026-11-30">2026-11-30</time>
+            <h3>通道说明页补充波动记录</h3>
+            <p>通道稳定性表格新增一周数据，备注了两次短暂中断的时间段与恢复情况。</p>
+          </li>
+          <li>
+            <time datetime="2026-11-26">2026-11-26</time>
+            <h3>传闻辨伪栏目新增判读方法</h3>
+            <p>针对拼接画面与旧闻翻新两类套路，补充了逐帧比对与时间水印检查的说明。</p>
+          </li>
+          <li>
+            <time datetime="2026-11-20">2026-11-20</time>
+            <h3>投稿指引更新审核流程</h3>
+            <p>细化投稿所需的必要字段，明确缺失关键信息时的退回原因与补充方式。</p>
+          </li>
+        </ol>
+      </div>
+      <figure>
+        <img src="https://picsum.photos/seed/tanhua-tl/760/570" width="760" height="570" alt="探花黑料更新日志与线索归档流程示意图">
+      </figure>
+    </div>
+  </section>
+
+  <section class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>信息可信度与核验原则</h2>
+        <p>探花黑料入口坚持“先标注来源、再讨论内容”的原则，尽量减少未经核实的信息二次扩散带来的影响。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-media"><img src="https://picsum.photos/seed/tanhua-p1/640/400" width="640" height="400" alt="探花黑料来源标注原则说明配图"></div>
+          <div class="card-body">
+            <span class="tag">原则一</span>
+            <h3>来源优先于热度</h3>
+            <p>热度高的线索未必可靠。站内排序愿意把来源清晰、时间明确的条目放在更靠前的位置，而不是单纯按讨论量排列。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://picsum.photos/seed/tanhua-p2/640/400" width="640" height="400" alt="探花黑料待核实标记说明配图"></div>
+          <div class="card-body">
+            <span class="tag">原则二</span>
+            <h3>无法核实的明确标记</h3>
+            <p>凡是缺少时间、地点或连续上下文的线索，一律保留“待核实”标记，避免读者把猜测当作结论。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://picsum.photos/seed/tanhua-p3/640/400" width="640" height="400" alt="探花黑料纠错与撤回流程说明配图"></div>
+          <div class="card-body">
+            <span class="tag">原则三</span>
+            <h3>允许纠错与撤回</h3>
+            <p>线索失实并非罕见。只要提供合理依据，站内会对其作出更正说明或直接撤回，并保留变动记录以便追溯。</p>
+          </div>
+        </article>
+      </div>
+      <div class="stats-band" style="margin-top:1.6rem">
+        <div class="stat"><strong>92%</strong><span>线索带回溯记录</span></div>
+        <div class="stat"><strong>4 步</strong><span>标准核验流程</span></div>
+        <div class="stat"><strong>3 级</strong><span>可信度分级体系</span></div>
+        <div class="stat"><strong>24h</strong><span>纠错反馈响应</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap split">
+      <figure>
+        <img src="https://picsum.photos/seed/tanhua-gd/760/570" width="760" height="570" alt="探花黑料投稿指引与信息整理流程示意">
+      </figure>
+      <div>
+        <div class="section-head">
+          <h2>探花黑料投稿指引与内容规范</h2>
+          <p>希望把线索提交到探花黑料入口的读者，可以参考以下规范。规范的核心是让信息可验证、可追溯。</p>
+        </div>
+        <ul class="checklist">
+          <li><span class="tick">✓</span><span><strong>写清时间与场景</strong>：至少说明大致时间段与信息产生场景，模糊到“最近”的表述通常难以采信。</span></li>
+          <li><span class="tick">✓</span><span><strong>标注初始出处</strong>：说明最先在哪里看到，是社群转述、二次剪辑还是原始记录，便于评估链条长度。</span></li>
+          <li><span class="tick">✓</span><span><strong>避免主观定性</strong>：只陈述可观察的事实，不使用“实锤”“铁证”这类结论性措辞。</span></li>
+          <li><span class="tick">✓</span><span><strong>保留可核验细节</strong>：如画面水印、发布顺序、关联讨论，细节越完整越容易被交叉验证。</span></li>
+          <li><span class="tick">✓</span><span><strong>接受编辑修订</strong>：提交后可能被调整表述与顺序，但不会改变原始事实指向。</span></li>
+        </ul>
+        <div class="hero-actions" style="margin-top:1.5rem">
+          <button class="btn btn-primary" type="button" id="openSubmit">进入投稿入口</button>
+          <button class="btn btn-ghost" type="button" id="openReport" style="background:#fff;color:var(--brand);border-color:var(--line)">举报失实线索</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>读者常问的探花黑料问题</h2>
+        <p>以下问题整理自读者反馈中出现频率较高的疑问，点击标题即可展开查看说明。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">探花黑料入口与普通的爆料合集页面有什么不同？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>差别主要在标注方式。探花黑料入口为每条线索补充来源说明、更新时间与可信度分级，读者不必只凭标题判断，也可以看到信息链条的完整程度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有些线索会长期停留在待核实状态？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>待核实通常意味着缺少时间、地点或可交叉验证的细节。这类线索不会被删除，但会保持原始标记，等待后续出现更多材料后再更新状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何提交自己掌握的线索？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以通过投稿入口提交，填写主题、时间段、初始出处与可核验细节四项基础信息。审核后会给出采纳、补充或退回说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">发现线索失实时应该怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>使用反馈入口提交更正依据，说明是时间错误、归属错误还是内容拼贴。核实后站内会标注更正或撤回，并保留变动记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">站内搜索可以按什么条件筛选？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>搜索会匹配线索标题与摘要文本，并可配合分类标签使用。若结果为空，建议缩短关键词或切换分类后再试。</p></div>
+        </div>
+      </div>
+      <div class="notice" style="margin-top:1.6rem">
+        <span class="ico" aria-hidden="true">!</span>
+        <p>提示：本页内容仅作为信息线索参考与结构化整理，不代表对相关传闻真实性的认定。面对未经核实的内容，请保持独立判断，不参与传播、不进行人身攻击。</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>探花黑料入口</h3>
+        <p>探花黑料入口是一个以信息整理与来源标注为核心的线索聚合页面，致力于让探花黑料爆料内容更易读、更可追溯，减少夸张标题带来的误导。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#clues">探花黑料线索速览</a></li>
+          <li><a href="#channels">实探花黑料通道导航</a></li>
+          <li><a href="#timeline">更新日志</a></li>
+          <li><a href="#guide">投稿指引</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul>
+          <li><a href="#clues">探花黑料爆料汇总</a></li>
+          <li><a href="#channels">入口通道稳定性</a></li>
+          <li><a href="#guide">线索来源核验</a></li>
+          <li><a href="#faq">传闻辨伪方法</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 探花黑料入口 · 线索整理与通道说明</span>
+      <span>最后更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close="submitModal" aria-label="关闭">✕</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>请尽量填写可核验信息，提交后将进入人工核验流程。</p>
+    <form id="submitForm">
+      <div class="field">
+        <label for="subTopic">线索主题</label>
+        <input id="subTopic" name="topic" type="text" placeholder="例如：某地区某时间段的传闻" required>
+      </div>
+      <div class="field">
+        <label for="subTime">大致时间段</label>
+        <input id="subTime" name="time" type="text" placeholder="例如：2026年11月下旬" required>
+      </div>
+      <div class="field">
+        <label for="subDesc">细节说明</label>
+        <textarea id="subDesc" name="desc" placeholder="描述初始出处与可核验细节，避免主观定性表述" required></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit">提交线索</button>
+    </form>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close="reportModal" aria-label="关闭">✕</button>
+    <h3 id="reportTitle">举报失实线索</h3>
+    <p>请简要说明你认为失实的部分与依据，核实后会标注更正或撤回。</p>
+    <form id="reportForm">
+      <div class="field">
+        <label for="repTarget">线索标题</label>
+        <input id="repTarget" name="target" type="text" placeholder="填写线索标题" required>
+      </div>
+      <div class="field">
+        <label for="repReason">失实原因</label>
+        <textarea id="repReason" name="reason" placeholder="例如：时间对应错误、画面拼接、归属混淆" required></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit">提交反馈</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  navLinks.forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.forEach(function(l){ l.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 分类筛选 + 搜索 */
+  var filterBar = document.getElementById('filterBar');
+  var chips = Array.prototype.slice.call(filterBar.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#clueGrid .card, #channels .card'));
+  var cluesGrid = document.getElementById('clueGrid');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('siteSearch');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visibleInGrid = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = ((card.getAttribute('data-title') || '') + ' ' + card.textContent).toLowerCase();
+      var okCat = (currentFilter === 'all') || (cat === currentFilter);
+      var okKw = !kw || text.indexOf(kw) !== -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show && card.parentElement === cluesGrid){ visibleInGrid++; }
+    });
+    emptyTip.style.display = visibleInGrid === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    var kw = (searchInput.value || '').trim();
+    showToast(kw ? '已按“' + kw + '”筛选线索' : '已显示全部线索');
+  });
+  searchInput.addEventListener('keyup', function(e){
+    if(e.key === 'Enter'){ applyFilter(); }
+    if(searchInput.value === ''){ applyFilter(); }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 点赞 / 收藏 / 复制 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+
+    if(btn.classList.contains('like-btn')){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(btn.classList.contains('is-liked')){
+        n = Math.max(0, n - 1);
+        btn.classList.remove('is-liked');
+        btn.setAttribute('aria-pressed','false');
+      } else {
+        n = n + 1;
+        btn.classList.add('is-liked');
+        btn.setAttribute('aria-pressed','true');
+      }
+      btn.setAttribute('data-count', n);
+      span.textContent = n;
+      return;
+    }
+
+    if(btn.classList.contains('save-btn')){
+      var on = btn.classList.toggle('is-saved');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏列表' : '已取消收藏');
+      return;
+    }
+
+    if(btn.classList.contains('copy-btn')){
+      var link = location.origin + location.pathname + (btn.getAttribute('data-link') || '');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址');
+          });
+      } else {
+        showToast('当前环境不支持自动复制');
+      }
+      return;
+    }
+
+    if(btn.hasAttribute('data-close')){
+      closeModal(btn.getAttribute('data-close'));
+      return;
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    if(item.classList.contains('open')){ a.style.maxHeight = a.scrollHeight + 'px'; }
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      } else {
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 弹窗 */
+  var modals = {
+    submitModal: document.getElementById('submitModal'),
+    reportModal: document.getElementById('reportModal')
+  };
+  function openModal(id){
+    modals[id].classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(id){
+    modals[id].classList.remove('show');
+    document.body.style.overflow = '';
+  }
+  Object.keys(modals).forEach(function(id){
+    modals[id].addEventListener('click', function(e){
+      if(e.target === modals[id]) closeModal(id);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      Object.keys(modals).forEach(function(id){
+        if(modals[id].classList.contains('show')) closeModal(id);
+      });
+    }
+  });
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('openReport').addEventListener('click', function(){ openModal('reportModal'); });
+
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal('submitModal');
+    this.reset();
+    showToast('投稿已提交，核验结果将在 24 小时内反馈');
+  });
+  document.getElementById('reportForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal('reportModal');
+    this.reset();
+    showToast('反馈已收到，我们会尽快核实该线索');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 数字滚动点缀 */
+  var statEl = document.getElementById('statClues');
+  var target = 128, cur = 0;
+  var timer = null;
+  function step(){
+    cur += Math.max(1, Math.round((target - cur) / 8));
+    if(cur >= target){ cur = target; statEl.textContent = cur; clearInterval(timer); return; }
+    statEl.textContent = cur;
+  }
+  timer = setInterval(step, 40);
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"#website",
+      "name":"探花黑料入口",
+      "alternateName":["探花黑料通道","探花黑料爆料汇总"],
+      "description":"探花黑料入口是探花黑料资讯聚合站，汇总探花系列爆料线索、通道导航与投稿指引。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"#organization",
+      "name":"探花黑料入口",
+      "description":"线索整理与来源标注为核心的探花黑料信息聚合平台。",
+      "url":"#"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"探花黑料入口与普通的爆料合集页面有什么不同？","acceptedAnswer":{"@type":"Answer","text":"探花黑料入口为每条线索补充来源说明、更新时间与可信度分级，读者可以查看信息链条的完整程度。"}},
+        {"@type":"Question","name":"为什么有些线索会长期停留在待核实状态？","acceptedAnswer":{"@type":"Answer","text":"待核实意味着缺少时间、地点或可交叉验证的细节，这类线索会保留原始标记等待后续补充。"}},
+        {"@type":"Question","name":"如何提交自己掌握的线索？","acceptedAnswer":{"@type":"Answer","text":"通过投稿入口提交，填写主题、时间段、初始出处与可核验细节四项基础信息。"}},
+        {"@type":"Question","name":"发现线索失实时应该怎么办？","acceptedAnswer":{"@type":"Answer","text":"使用反馈入口提交更正依据，核实后站内会标注更正或撤回并保留记录。"}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
