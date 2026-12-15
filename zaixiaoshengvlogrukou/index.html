@@ -1,0 +1,908 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在校生vlog入口_校园生活记录指南_学生创作者投稿平台</title>
+<meta name="description" content="在校生vlog入口为校园学生创作者提供vlog拍摄指南、投稿通道与作品精选，记录宿舍、课堂、社团与毕业季的真实校园生活，让每一段青春影像被看见。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3b5bdb;
+  --brand-2:#5f7cf5;
+  --accent:#f0833a;
+  --ink:#1d2433;
+  --ink-2:#4a5568;
+  --line:#dfe5f1;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --ok:#2f9e6b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(30,44,80,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.12rem;color:var(--ink)}
+.logo:hover{text-decoration:none}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:.5px;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink)
+}
+nav.main ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#eef2ff;color:var(--brand);text-decoration:none}
+.nav-cta{
+  background:var(--brand);color:#fff;border-radius:10px;padding:.55rem 1rem;font-size:.92rem;
+  border:none;cursor:pointer;transition:transform .2s,background .2s;
+}
+.nav-cta:hover{background:var(--brand-2);transform:translateY(-1px)}
+@media(max-width:860px){
+  .nav-toggle{display:inline-block}
+  nav.main{display:none;width:100%}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:.4rem 0}
+  .nav-bar{flex-wrap:wrap}
+  .nav-cta{margin-left:auto}
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 380px at 80% -10%, rgba(240,131,58,.16), transparent 65%),
+    radial-gradient(700px 320px at 5% 0%, rgba(59,91,219,.14), transparent 60%),
+    #fff;
+  border-bottom:1px solid var(--line);
+  padding:3.2rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero .eyebrow{
+  display:inline-block;background:#eef2ff;color:var(--brand);
+  font-size:.82rem;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;letter-spacing:.4px;
+}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem)}
+.hero p.lead{color:var(--ink-2);font-size:1.03rem;margin:0 0 1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;border-radius:12px;padding:.7rem 1.3rem;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;font-weight:600;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-2);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand)}
+.hero-stats div span{font-size:.85rem;color:var(--ink-2)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;background:#fff;
+}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-2);padding:.6rem .8rem 0}
+@media(max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero{padding:2.2rem 0}
+}
+
+/* section general */
+section{padding:3.2rem 0}
+section.alt{background:#fff;border-block:1px solid var(--line)}
+.sec-head{max-width:720px;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem)}
+.sec-head p{color:var(--ink-2);margin:0}
+.kicker{font-size:.8rem;letter-spacing:1.6px;color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:.4rem}
+
+/* cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c8d3ee}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card .body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{font-size:1.05rem;margin:0}
+.card p{margin:0;color:var(--ink-2);font-size:.92rem}
+.tag{
+  display:inline-block;font-size:.75rem;background:#eef2ff;color:var(--brand);
+  padding:.18rem .6rem;border-radius:999px;align-self:flex-start;
+}
+.card-foot{display:flex;align-items:center;gap:.6rem;margin-top:auto;font-size:.82rem;color:var(--ink-2)}
+.card-foot button{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--ink-2);transition:.2s;
+}
+.card-foot button:hover{border-color:var(--brand);color:var(--brand)}
+.card-foot button.on{background:#fff1e8;border-color:var(--accent);color:#c25b12}
+.card-foot button.liked{background:#eef2ff;border-color:var(--brand);color:var(--brand)}
+@media(max-width:960px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+/* filter bar */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;
+  font-size:.88rem;cursor:pointer;color:var(--ink-2);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+.search-row input{
+  flex:1 1 240px;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-row input:focus{border-color:var(--brand)}
+.search-row button{
+  padding:.6rem 1.2rem;border-radius:10px;border:1px solid var(--brand);
+  background:var(--brand);color:#fff;font-size:.92rem;cursor:pointer;
+}
+.search-row button:hover{background:var(--brand-2)}
+.result-hint{font-size:.86rem;color:var(--ink-2);margin:0 0 1rem}
+.empty{
+  padding:2rem;text-align:center;color:var(--ink-2);border:1px dashed var(--line);
+  border-radius:var(--radius);background:#fff;display:none;
+}
+
+/* guide list */
+.guide{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.guide-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;
+}
+.guide-item h3{font-size:1rem;margin-bottom:.35rem;color:var(--brand)}
+.guide-item p{margin:0;font-size:.92rem;color:var(--ink-2)}
+@media(max-width:720px){.guide{grid-template-columns:1fr}}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:1rem;
+  color:var(--ink);font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .icon{transition:transform .25s;color:var(--brand);font-size:1.1rem}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* quote / about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.about-grid img{border-radius:18px;box-shadow:var(--shadow)}
+.about-list{list-style:none;padding:0;margin:1rem 0 0}
+.about-list li{padding:.4rem 0 .4rem 1.6rem;position:relative;color:var(--ink-2);font-size:.95rem}
+.about-list li::before{
+  content:"";position:absolute;left:0;top:.95rem;width:8px;height:8px;border-radius:50%;
+  background:var(--accent);
+}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr}}
+
+/* news timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.4rem 2rem}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.55rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.timeline h3{font-size:1rem;margin:.15rem 0 .2rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,#2f4bc9,#3b5bdb 55%,#6c5ce0);
+  color:#fff;border-radius:22px;padding:2.6rem 2rem;text-align:center;
+}
+.cta-band h2{color:#fff;font-size:clamp(1.3rem,2.6vw,1.9rem)}
+.cta-band p{color:#dbe3ff;max-width:620px;margin:0 auto 1.5rem}
+.cta-band .btn-primary{background:#fff;color:var(--brand)}
+.cta-band .btn-primary:hover{background:#eef2ff}
+.cta-band .btn-ghost{background:transparent;border-color:rgba(255,255,255,.6);color:#fff}
+.cta-band .btn-ghost:hover{border-color:#fff;color:#fff}
+
+/* footer */
+footer.site{background:#18203a;color:#b9c3dc;padding:2.8rem 0 1.6rem;font-size:.92rem}
+footer.site a{color:#cdd7f5}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.45rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:#8b96b5;
+}
+@media(max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+/* toast + modal + top */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#18203a;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,28,50,.55);display:none;place-items:center;
+  padding:1.2rem;z-index:90;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:480px;width:100%;padding:1.6rem 1.6rem 1.3rem;
+  box-shadow:var(--shadow);position:relative;
+}
+.modal h2{font-size:1.15rem;margin-bottom:.6rem}
+.modal p{color:var(--ink-2);font-size:.93rem;margin:0 0 .9rem}
+.modal textarea,.modal input{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.94rem;font-family:inherit;margin-bottom:.7rem;color:var(--ink);
+}
+.modal .close{
+  position:absolute;right:.8rem;top:.6rem;border:none;background:none;font-size:1.3rem;
+  cursor:pointer;color:var(--ink-2);line-height:1;
+}
+.modal .close:hover{color:var(--brand)}
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.3s;z-index:70;box-shadow:var(--shadow);
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2)}
+.note{font-size:.84rem;color:var(--ink-2);margin-top:.6rem}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="mark">在校生vlog入口</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#showcase">作品精选</a></li>
+        <li><a href="#guide">拍摄指南</a></li>
+        <li><a href="#campus">校园选题</a></li>
+        <li><a href="#news">校园动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#submit">我要投稿</a></li>
+      </ul>
+    </nav>
+    <button class="nav-cta" data-open="submitModal">投稿入口</button>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">校园生活影像 · 学生创作者聚集地</span>
+        <h1>在校生vlog入口：记录真实校园，让青春被看见</h1>
+        <p class="lead">从宿舍清晨到傍晚操场，从实验楼走廊到图书馆闭馆音乐，在校生vlog入口为每一位学生创作者提供稳定的拍摄参考、选题灵感与投稿通道。不必等待设备齐全，一部手机、一段真诚的旁白，就足以构成属于你的校园记忆与影像档案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#showcase">浏览精选作品</a>
+          <button class="btn btn-ghost" data-open="submitModal">打开投稿入口</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1280+</strong><span>在架校园影像</span></div>
+          <div><strong>42</strong><span>高校创作小组</span></div>
+          <div><strong>7 天</strong><span>平均审核周期</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=70" alt="在校生vlog入口展示的校园教学楼与学生在草坪上拍摄视频的场景" width="900" height="600" loading="eager">
+        <figcaption>在校生vlog入口：把课堂内外的真实片段整理成可回看的青春档案。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- SHOWCASE -->
+  <section id="showcase">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Showcase</div>
+        <h2>在校生vlog作品精选</h2>
+        <p>这些作品来自不同年级、不同专业的学生创作者，主题覆盖宿舍日常、课堂碎片、社团排练与毕业季告别。你可以按标签筛选，也可以直接搜索感兴趣的关键词。</p>
+      </div>
+
+      <div class="search-row">
+        <input id="searchInput" type="search" placeholder="搜索作品标题或标签，例如：图书馆、社团、毕业季" aria-label="搜索在校生vlog作品">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+      <div class="filters" id="chips" role="group" aria-label="作品标签筛选">
+        <button class="chip active" data-tag="全部">全部</button>
+        <button class="chip" data-tag="宿舍日常">宿舍日常</button>
+        <button class="chip" data-tag="课堂碎片">课堂碎片</button>
+        <button class="chip" data-tag="社团活动">社团活动</button>
+        <button class="chip" data-tag="毕业季">毕业季</button>
+        <button class="chip" data-tag="自习备考">自习备考</button>
+      </div>
+      <p class="result-hint" id="resultHint">当前展示全部作品，共 6 条。</p>
+
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-tags="宿舍日常 自习备考" data-title="清晨六点半的宿舍走廊早餐计划">
+          <img src="https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=700&q=70" alt="在校生vlog拍摄宿舍走廊与早餐准备场景" width="700" height="440" loading="lazy">
+          <div class="body">
+            <span class="tag">宿舍日常</span>
+            <h3>清晨六点半的宿舍走廊早餐计划</h3>
+            <p>把四个人的起床习惯拍成一支三分钟短片，从电饭煲到共享台灯，记录宿舍生活的秩序感。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="126" type="button">♡ 126</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="课堂碎片" data-title="一节早八课的第一排视角">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=700&q=70" alt="在校生vlog记录早八课堂与学生在教室前排做笔记" width="700" height="440" loading="lazy">
+          <div class="body">
+            <span class="tag">课堂碎片</span>
+            <h3>一节早八课的第一排视角</h3>
+            <p>镜头从书包拉链打开开始，记录板书、提问与下课铃，适合练习固定机位与现场收音。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="98" type="button">♡ 98</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="社团活动" data-title="话剧社彩排夜：舞台灯亮之前">
+          <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=700&q=70" alt="在校生vlog拍摄话剧社彩排与舞台灯光布置" width="700" height="440" loading="lazy">
+          <div class="body">
+            <span class="tag">社团活动</span>
+            <h3>话剧社彩排夜：舞台灯亮之前</h3>
+            <p>用双机位拍下后台的手忙脚乱与台上的从容，社团故事最容易拍出情绪层次。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="214" type="button">♡ 214</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="毕业季" data-title="毕业前最后一次走遍校园">
+          <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=700&q=70" alt="在校生vlog记录毕业季学生在校园合影与告别" width="700" height="440" loading="lazy">
+          <div class="body">
+            <span class="tag">毕业季</span>
+            <h3>毕业前最后一次走遍校园</h3>
+            <p>从东门到图书馆再到宿舍楼下，路线式拍摄让情绪自然累积，结尾留白更动人。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="342" type="button">♡ 342</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="自习备考 课堂碎片" data-title="图书馆闭馆前的四十分钟">
+          <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=700&q=70" alt="在校生vlog记录图书馆自习与闭馆前安静的书架" width="700" height="440" loading="lazy">
+          <div class="body">
+            <span class="tag">自习备考</span>
+            <h3>图书馆闭馆前的四十分钟</h3>
+            <p>低照度环境下的噪点控制、翻页声的保留、结尾的闭馆音乐，都是这支片子的看点。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="157" type="button">♡ 157</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="社团活动 宿舍日常" data-title="宿舍楼层篮球赛的一镜到底">
+          <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=700&q=70" alt="在校生vlog拍摄宿舍楼层篮球赛与同学运动画面" width="700" height="440" loading="lazy">
+          <div class="body">
+            <span class="tag">社团活动</span>
+            <h3>宿舍楼层篮球赛的一镜到底</h3>
+            <p>在有限空间里练习运镜与跟拍，观众的欢呼声成为最真实的背景音。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="73" type="button">♡ 73</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState">没有找到匹配的作品，试试更换关键词或切换标签。</div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="alt" id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Guide</div>
+        <h2>在校生vlog拍摄指南</h2>
+        <p>在校生vlog入口希望降低创作门槛，所以把常见问题拆成可执行的小步骤。以下四条建议适用于手机与入门相机，按顺序练习即可明显提升成片完整度。</p>
+      </div>
+      <div class="guide">
+        <div class="guide-item">
+          <h3>一、先定一条校园动线</h3>
+          <p>不要一开始就追求素材量。选定一条从宿舍到教学楼、从食堂到操场的固定路线，用三到五个机位完成同一段动线，画面天然具备连续感，后期剪辑也更省力。</p>
+        </div>
+        <div class="guide-item">
+          <h3>二、声音比画质更重要</h3>
+          <p>校园环境噪声复杂，建议给手机加一个领夹麦，或在安静角落补录旁白。在校生vlog入口的作品复审中，声音清楚的作品完成率明显更高。</p>
+        </div>
+        <div class="guide-item">
+          <h3>三、用细节替代空镜</h3>
+          <p>翻开的课本、贴满便利贴的桌面、走廊尽头的饮水机，这些具体细节比随手拍天空更能让观众代入校园生活，也更利于画面被记住。</p>
+        </div>
+        <div class="guide-item">
+          <h3>四、给结尾留一个落点</h3>
+          <p>可以是一句当天的总结，也可以是关灯、合上电脑、走出教室门的动作。结尾明确，整支vlog就不会显得松散。</p>
+        </div>
+      </div>
+      <p class="note">以上内容为在校生vlog入口编辑整理的拍摄建议，适用于日常记录与投稿作品准备。</p>
+    </div>
+  </section>
+
+  <!-- CAMPUS TOPICS -->
+  <section id="campus">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Topics</div>
+        <h2>校园选题库：从生活里找镜头</h2>
+        <p>选题不必宏大。把日常拆小、拍细，反而更容易形成系列。以下选题方向已按在校生vlog入口的投稿情况整理，供你挑选。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=700&q=70" alt="校园建筑与学生在校内行走，适合作为在校生vlog片头素材" width="700" height="440" loading="lazy">
+          <div class="body">
+            <span class="tag">选题方向</span>
+            <h3>校园地标的一天</h3>
+            <p>同一栋楼在清晨、正午、傍晚的光线与人群完全不同。固定三个时间点拍摄，素材本身就构成叙事。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=70" alt="学生在课桌前讨论小组作业，适合在校生vlog学习主题" width="700" height="440" loading="lazy">
+          <div class="body">
+            <span class="tag">选题方向</span>
+            <h3>小组作业的真实进度</h3>
+            <p>会议记录、白板草图、临时改方案，过程比结果更有意思。注意保护同学隐私，出镜前先沟通。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="大学生在校园里交流拍摄，适合在校生vlog人物选题" width="700" height="440" loading="lazy">
+          <div class="body">
+            <span class="tag">选题方向</span>
+            <h3>同专业的一天</h3>
+            <p>从课表讲到实验课，用一天时间讲清一个专业的日常，是评论区互动率最高的内容类型之一。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="alt" id="about">
+    <div class="wrap about-grid">
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=900&q=70" alt="在校生vlog入口编辑与学生创作者在校园内讨论选题" width="900" height="600" loading="lazy">
+      </figure>
+      <div>
+        <div class="kicker">About</div>
+        <h2>在校生vlog入口想做的事</h2>
+        <p>我们希望校园影像不必依赖复杂设备，也不必追逐流量话术。真实、清楚、有来处，是这个入口最看重的三件事。学生创作者在这里提交作品，经过内容与版权核对后进入展示区，形成可长期查阅的校园档案。</p>
+        <ul class="about-list">
+          <li>作品按校园场景与时间线整理，方便学弟学妹按需查找</li>
+          <li>投稿前可先阅读拍摄指南，减少因收音与素材不足造成的返工</li>
+          <li>所有展示作品均标注作者、年级与拍摄时间，方便追溯</li>
+          <li>对涉及同学肖像的内容，需取得出镜人同意后再上传</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Campus Log</div>
+        <h2>校园创作动态</h2>
+        <p>来自在校生vlog入口编辑部的近期记录，包含选题方向、征集活动与拍摄经验更新。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>冬季校园影像征集开启</h3>
+          <p>本次以"期末周的一天"为主题，鼓励记录自习室、走廊背题与深夜便利店。投稿需为原创，时长建议 2 到 5 分钟。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-24">2026 年 11 月 24 日</time>
+          <h3>收音设备体验笔记更新</h3>
+          <p>编辑部整理了三种常见领夹麦在教室、宿舍与操场的实际录音表现，供首次拍摄的同学参考。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-12">2026 年 11 月 12 日</time>
+          <h3>社团题材成为投稿热门</h3>
+          <p>近两周投稿中，社团排练与文体活动类占比明显上升，建议拍摄前与社团负责人沟通场地与拍摄时段。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          <h3>作品展示页结构调整</h3>
+          <p>新增标签筛选与关键词搜索，方便按宿舍日常、课堂碎片、自习备考等方向快速浏览校园影像。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>把你的校园一天，放进在校生vlog入口</h2>
+        <p>无论是一支完整的校园记录，还是一段三分钟的日常片段，只要内容真实、画面清楚，都可以通过投稿入口提交。审核通过后，作品将出现在精选展区，并同步标注作者信息。</p>
+        <button class="btn btn-primary" data-open="submitModal">进入投稿通道</button>
+        <button class="btn btn-ghost" data-open="shareModal">分享本页</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">FAQ</div>
+        <h2>关于在校生vlog入口的常见问题</h2>
+        <p>点击问题即可展开答案。若仍有疑问，可在投稿入口留言，我们会按顺序回复。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">投稿需要什么设备？<span class="icon">+</span></button>
+        <div class="faq-a"><p>手机即可。建议使用稳定器或把手机靠在书本上固定机位，并尽量使用外接麦克风或安静环境录制旁白。画质并不是审核的第一标准，内容和清晰度更重要。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">出镜同学需要同意吗？<span class="icon">+</span></button>
+        <div class="faq-a"><p>需要。请在上传前取得出镜人的明确同意，尤其是宿舍、课堂与社团排练场景。若画面包含他人正脸且无法取得同意，建议调整机位或进行遮挡处理。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">审核一般需要多久？<span class="icon">+</span></button>
+        <div class="faq-a"><p>通常在七个工作日内完成初审。遇到征集高峰期可能延后，我们会在投稿入口页面同步当前排队情况。若需补充材料，会通过留言方式联系作者。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">可以用背景音乐吗？<span class="icon">+</span></button>
+        <div class="faq-a"><p>可以使用无版权或已获授权的音乐素材，并在提交时注明来源。若无法确认授权，建议使用现场环境声或平台提供的可商用曲库，避免后续产生版权争议。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">作品会长期展示吗？<span class="icon">+</span></button>
+        <div class="faq-a"><p>通过审核的作品会进入精选展区并长期保留，作者可随时申请更新标题或简介。如需下架，也可通过投稿入口提交申请，我们会在核对后处理。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBMIT -->
+  <section id="submit">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Submit</div>
+        <h2>投稿入口说明</h2>
+        <p>在校生vlog入口目前接受在校学生个人或小组投稿。提交前请准备好作品标题、拍摄时间、涉及场景与一段百字以内的简介，方便审核与展示。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <div class="body">
+            <h3>投稿材料清单</h3>
+            <p>作品文件或可访问链接、封面图一张、作者年级与专业、出镜人授权说明、音乐素材来源。材料齐全的作品通常会更快通过初审。</p>
+            <button class="btn btn-primary" data-open="submitModal" type="button">填写投稿信息</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="body">
+            <h3>内容边界提示</h3>
+            <p>作品需为本人原创，不得包含未经授权的课堂录音、他人隐私画面或商业推广内容。涉及校外场景时，请说明拍摄地点与许可情况。</p>
+            <button class="btn btn-ghost" data-open="reportModal" type="button">内容问题反馈</button>
+          </div>
+        </div>
+      </div>
+      <p class="note">本页为在校生vlog入口的展示与说明页面，投稿结果以最终审核通知为准。</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>在校生vlog入口</h3>
+        <p style="margin:0 0 .8rem">面向在校学生的校园影像记录与投稿平台，关注真实生活、清晰表达与长期保存。</p>
+        <button class="btn btn-ghost" data-open="shareModal" type="button" style="color:#cdd7f5;border-color:rgba(255,255,255,.4);background:transparent">复制页面链接</button>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#showcase">作品精选</a></li>
+          <li><a href="#guide">拍摄指南</a></li>
+          <li><a href="#campus">校园选题</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#submit">投稿入口说明</a></li>
+          <li><a href="#news">创作动态</a></li>
+          <li><a href="#about">关于我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容规范</h3>
+        <ul>
+          <li>原创作品优先</li>
+          <li>出镜需获授权</li>
+          <li>音乐素材注明来源</li>
+          <li>保护个人隐私</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 在校生vlog入口 · 校园影像记录平台</span>
+      <span>内容仅供校园记录与交流参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="close" data-close type="button" aria-label="关闭">×</button>
+    <h2 id="submitTitle">在校生vlog入口 · 投稿</h2>
+    <p>填写基础信息后即可提交，审核结果将通过你留下的联系方式通知。</p>
+    <input id="submitTitleInput" type="text" placeholder="作品标题，例如：图书馆闭馆前的四十分钟" aria-label="作品标题">
+    <input id="submitContact" type="text" placeholder="联系方式（邮箱或常用账号）" aria-label="联系方式">
+    <textarea id="submitNote" rows="3" placeholder="一句话简介：拍摄时间、场景与想表达的内容" aria-label="作品简介"></textarea>
+    <button class="btn btn-primary" id="submitSend" type="button">提交投稿</button>
+  </div>
+</div>
+
+<div class="modal-mask" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <button class="close" data-close type="button" aria-label="关闭">×</button>
+    <h2 id="shareTitle">分享在校生vlog入口</h2>
+    <p>复制下方链接，发送给正在拍摄校园记录的同学。</p>
+    <input id="shareLink" type="text" readonly aria-label="页面链接">
+    <button class="btn btn-primary" id="copyLink" type="button">复制链接</button>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <button class="close" data-close type="button" aria-label="关闭">×</button>
+    <h2 id="reportTitle">内容问题反馈</h2>
+    <p>请简要描述你遇到的问题，我们会尽快核对处理。</p>
+    <textarea id="reportText" rows="3" placeholder="例如：作品涉及未经授权的课堂录音" aria-label="反馈内容"></textarea>
+    <button class="btn btn-primary" id="reportSend" type="button">提交反馈</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* mobile nav */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'× 关闭':'☰ 导航';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 导航';
+    }
+  });
+
+  /* filter + search */
+  var chips=document.querySelectorAll('#chips .chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var input=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var hint=document.getElementById('resultHint');
+  var empty=document.getElementById('emptyState');
+  var activeTag='全部';
+
+  function applyFilter(){
+    var q=input.value.trim().toLowerCase();
+    var count=0;
+    cards.forEach(function(card){
+      var tags=(card.getAttribute('data-tags')||'').toLowerCase();
+      var title=(card.getAttribute('data-title')||'').toLowerCase();
+      var text=card.textContent.toLowerCase();
+      var tagOk=(activeTag==='全部')||tags.indexOf(activeTag.toLowerCase())>-1;
+      var qOk=!q||title.indexOf(q)>-1||tags.indexOf(q)>-1||text.indexOf(q)>-1;
+      var show=tagOk&&qOk;
+      card.style.display=show?'':'none';
+      if(show)count++;
+    });
+    empty.style.display=count?'none':'block';
+    hint.textContent=q||activeTag!=='全部'
+      ? '筛选结果：共 '+count+' 条作品。'
+      : '当前展示全部作品，共 '+cards.length+' 条。';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click',applyFilter);
+  input.addEventListener('input',function(){if(!input.value.trim())applyFilter();});
+  input.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();applyFilter();}});
+
+  /* like + fav */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      var liked=btn.classList.toggle('liked');
+      var n=liked?base+1:base;
+      btn.textContent=(liked?'♥ ':'♡ ')+n;
+      toast(liked?'已点赞，感谢支持':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      toast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* modal helpers */
+  function openModal(id){
+    var m=document.getElementById(id);
+    if(!m)return;
+    m.classList.add('open');
+    var f=m.querySelector('input,textarea,button');
+    if(f)setTimeout(function(){f.focus();},60);
+  }
+  function closeAll(){
+    document.querySelectorAll('.modal-mask.open').forEach(function(m){m.classList.remove('open');});
+  }
+  document.querySelectorAll('[data-open]').forEach(function(el){
+    el.addEventListener('click',function(){openModal(el.getAttribute('data-open'));});
+  });
+  document.querySelectorAll('[data-close]').forEach(function(el){
+    el.addEventListener('click',closeAll);
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click',function(e){if(e.target===mask)closeAll();});
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
+
+  /* share link */
+  var shareLink=document.getElementById('shareLink');
+  shareLink.value=location.href.split('#')[0];
+
+  function copyText(text){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve,reject){
+      try{
+        var ta=document.createElement('textarea');
+        ta.value=text;document.body.appendChild(ta);ta.select();
+        document.execCommand('copy');document.body.removeChild(ta);resolve();
+      }catch(err){reject(err);}
+    });
+  }
+  document.getElementById('copyLink').addEventListener('click',function(){
+    copyText(shareLink.value).then(function(){
+      toast('链接已复制，可发送给同学');
+    }).catch(function(){
+      toast('复制失败，请手动选择链接复制');
+    });
+  });
+
+  /* submit */
+  document.getElementById('submitSend').addEventListener('click',function(){
+    var t=document.getElementById('submitTitleInput').value.trim();
+    var c=document.getElementById('submitContact').value.trim();
+    if(!t||!c){
+      toast('请填写作品标题与联系方式');
+      return;
+    }
+    toast('投稿信息已记录，等待审核通知');
+    document.getElementById('submitTitleInput').value='';
+    document.getElementById('submitContact').value='';
+    document.getElementById('submitNote').value='';
+    closeAll();
+  });
+
+  /* report */
+  document.getElementById('reportSend').addEventListener('click',function(){
+    var r=document.getElementById('reportText').value.trim();
+    if(!r){toast('请先填写反馈内容');return;}
+    toast('反馈已提交，我们会尽快核对');
+    document.getElementById('reportText').value='';
+    closeAll();
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"在校生vlog入口",
+  "alternateName":"校园影像记录与投稿平台",
+  "url":"https://example.com/zaixiaosheng-vlog",
+  "description":"在校生vlog入口为校园学生创作者提供vlog拍摄指南、投稿通道与作品精选，记录宿舍、课堂、社团与毕业季的真实校园生活。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"在校生vlog入口编辑部"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/zaixiaosheng-vlog?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+  </html>
