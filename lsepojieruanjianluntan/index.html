@@ -1,0 +1,837 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>绿色破解软件论坛_软件资源交流社区_破解补丁分享站</title>
+<meta name="description" content="绿色破解软件论坛，专注绿色软件资源交流与破解补丁分享，提供软件评测、安装教程、常见问题解答，打造可信赖的软件爱好者社区。">
+<meta name="keywords" content="绿色破解软件论坛,软件资源交流,破解补丁分享">
+<meta name="author" content="绿色破解软件论坛">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.lvsesoft-forum.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="绿色破解软件论坛_软件资源交流社区_破解补丁分享站">
+<meta property="og:description" content="绿色破解软件论坛，专注绿色软件资源交流与破解补丁分享，提供软件评测、安装教程、常见问题解答。">
+<style>
+:root{
+  --brand:#1f7a5c;
+  --brand-dark:#155c45;
+  --brand-light:#e6f4ee;
+  --accent:#e07a3f;
+  --accent-light:#fdf0e7;
+  --ink:#1b2b28;
+  --ink-soft:#3f5750;
+  --muted:#6b807a;
+  --line:#d5e3dd;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(27,43,40,.08);
+  --shadow-lg:0 14px 40px rgba(27,43,40,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.container{width:92%;max-width:1180px;margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+
+/* ===== 头部导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:70px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:1.12rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo .dot{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--brand),#38a37e);display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;box-shadow:0 4px 12px rgba(31,122,92,.35)}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{padding:8px 13px;border-radius:9px;font-size:.94rem;color:var(--ink-soft);transition:background .2s,color .2s;font-weight:500}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-light);color:var(--brand-dark);outline:none}
+.nav-links a:focus-visible{box-shadow:0 0 0 2px var(--brand)}
+.nav-cta{
+  background:var(--brand);color:#fff !important;padding:9px 18px !important;border-radius:10px !important;
+  font-weight:600;transition:background .2s,transform .2s;
+}
+.nav-cta:hover{background:var(--brand-dark) !important;transform:translateY(-1px)}
+.menu-toggle{display:none;width:44px;height:44px;border-radius:10px;border:1px solid var(--line);align-items:center;justify-content:center;flex-direction:column;gap:5px;background:#fff}
+.menu-toggle span{display:block;width:20px;height:2px;background:var(--ink-soft);border-radius:2px;transition:.25s}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,#d9f0e7 0%,transparent 60%),
+    radial-gradient(700px 380px at 92% 8%,#fbe6d6 0%,transparent 55%),
+    linear-gradient(180deg,#f6faf8 0%,#eff7f3 100%);
+  padding:74px 0 66px;border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.hero-tag{display:inline-flex;align-items:center;gap:7px;background:var(--brand-light);color:var(--brand-dark);padding:6px 14px;border-radius:999px;font-size:.83rem;font-weight:600;margin-bottom:18px;border:1px solid #c6e6d9}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.3;font-weight:800;letter-spacing:.3px;color:var(--ink)}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:9px;background:rgba(224,122,63,.22);border-radius:4px;z-index:-1}
+.hero p.lead{margin-top:18px;font-size:1.02rem;color:var(--ink-soft);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:11px;font-weight:600;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s;border:1px solid transparent}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,122,92,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 12px 26px rgba(31,122,92,.34)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#c6e6d9}
+.btn-ghost:hover{background:var(--brand-light);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:26px;margin-top:34px;padding-top:24px;border-top:1px dashed #c6ded4}
+.hero-stats strong{display:block;font-size:1.5rem;font-weight:800;color:var(--brand-dark);line-height:1.2}
+.hero-stats span{font-size:.83rem;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:18px;box-shadow:var(--shadow-lg);border:1px solid #e3efe9;object-fit:cover;width:100%;aspect-ratio:4/3}
+.float-card{
+  position:absolute;background:#fff;border-radius:12px;padding:12px 16px;box-shadow:var(--shadow);
+  border:1px solid var(--line);font-size:.82rem;display:flex;align-items:center;gap:9px;
+}
+.float-card .ic{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;color:#fff;font-size:.8rem;flex-shrink:0}
+.fc1{left:-14px;bottom:26px;animation:floatA 5s ease-in-out infinite}
+.fc1 .ic{background:var(--brand)}
+.fc2{right:-10px;top:22px;animation:floatA 5s ease-in-out infinite .8s}
+.fc2 .ic{background:var(--accent)}
+@keyframes floatA{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+
+/* ===== 通用区块 ===== */
+section{padding:70px 0}
+.section-head{max-width:760px;margin-bottom:36px}
+.section-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.kicker{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.5px;color:var(--accent);text-transform:uppercase;margin-bottom:10px}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);font-weight:800;line-height:1.35;color:var(--ink)}
+.section-head p{margin-top:12px;color:var(--ink-soft);font-size:.98rem}
+
+/* ===== 资源筛选 ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:26px}
+.search-box{position:relative;flex:1 1 280px;min-width:220px}
+.search-box input{
+  width:100%;padding:11px 16px 11px 42px;border-radius:11px;border:1px solid var(--line);
+  background:#fff;font-size:.93rem;color:var(--ink);transition:border .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,122,92,.16)}
+.search-box .mag{position:absolute;left:15px;top:50%;transform:translateY(-50%);color:var(--muted);font-size:.95rem}
+.chip{
+  padding:8px 16px;border-radius:999px;background:#fff;border:1px solid var(--line);
+  font-size:.86rem;color:var(--ink-soft);transition:.2s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 12px rgba(31,122,92,.28)}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.empty-tip{display:none;padding:30px;text-align:center;color:var(--muted);background:#fff;border-radius:12px;border:1px dashed var(--line)}
+
+/* ===== 资源卡片网格 ===== */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:22px}
+.res-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid #e3efe9;
+  box-shadow:0 2px 10px rgba(27,43,40,.05);transition:transform .22s,box-shadow .22s;
+  display:flex;flex-direction:column;
+}
+.res-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.res-card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#eef6f2}
+.res-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.res-card:hover .thumb img{transform:scale(1.05)}
+.badge{position:absolute;top:11px;left:11px;background:rgba(21,92,69,.92);color:#fff;font-size:.72rem;padding:3px 10px;border-radius:999px;font-weight:600;letter-spacing:.4px}
+.res-body{padding:17px 18px 18px;display:flex;flex-direction:column;flex:1}
+.res-body h3{font-size:1.03rem;font-weight:700;line-height:1.5;margin-bottom:8px}
+.res-body h3 a:hover{color:var(--brand)}
+.res-body p{font-size:.86rem;color:var(--muted);flex:1;line-height:1.65}
+.res-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px;padding-top:12px;border-top:1px dashed #e0ece6;font-size:.8rem;color:var(--muted)}
+.like-btn{display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border-radius:8px;background:var(--bg);border:1px solid var(--line);font-size:.8rem;color:var(--ink-soft);transition:.2s;font-weight:600}
+.like-btn:hover{background:var(--accent-light);border-color:#f3cdb4;color:var(--accent)}
+.like-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.like-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* ===== 指南 / 步骤 ===== */
+.guide{background:linear-gradient(180deg,#ffffff 0%,#f2f9f5 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;counter-reset:step}
+.step{background:#fff;border:1px solid #e3efe9;border-radius:var(--radius);padding:26px 22px;position:relative;transition:box-shadow .2s,transform .2s}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.5rem;font-weight:800;color:var(--brand);opacity:.35;display:block;margin-bottom:8px;font-family:Georgia,serif;
+}
+.step h3{font-size:1.02rem;font-weight:700;margin-bottom:8px}
+.step p{font-size:.88rem;color:var(--muted);line-height:1.7}
+
+/* ===== 文章/资讯列表 ===== */
+.news-layout{display:grid;grid-template-columns:1.5fr 1fr;gap:28px;align-items:start}
+.article-list{display:flex;flex-direction:column;gap:16px}
+.article-item{
+  display:flex;gap:16px;background:#fff;border:1px solid #e3efe9;border-radius:var(--radius);
+  padding:16px;transition:box-shadow .2s,transform .2s;
+}
+.article-item:hover{box-shadow:var(--shadow);transform:translateX(3px)}
+.article-item img{width:104px;height:84px;object-fit:cover;border-radius:10px;flex-shrink:0}
+.article-item h3{font-size:.98rem;font-weight:700;line-height:1.5;margin-bottom:6px}
+.article-item h3 a:hover{color:var(--brand)}
+.article-item p{font-size:.83rem;color:var(--muted);line-height:1.6}
+.article-item .date{font-size:.76rem;color:var(--accent);font-weight:600;margin-top:6px;display:block}
+.side-panel{background:#fff;border:1px solid #e3efe9;border-radius:var(--radius);padding:22px;box-shadow:0 2px 10px rgba(27,43,40,.04)}
+.side-panel h3{font-size:1rem;font-weight:700;margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.side-panel .tag-cloud{display:flex;flex-wrap:wrap;gap:8px}
+.side-panel .tag-cloud span{background:var(--brand-light);color:var(--brand-dark);font-size:.78rem;padding:5px 12px;border-radius:999px;font-weight:500}
+.hot-list li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;font-size:.86rem;color:var(--ink-soft);border-bottom:1px dashed #eef5f1}
+.hot-list li:last-child{border-bottom:none}
+.hot-list .no{font-weight:800;color:var(--accent);font-size:.85rem;flex-shrink:0;width:18px}
+.hot-list a:hover{color:var(--brand)}
+
+/* ===== 评价 ===== */
+.reviews{background:#ffffff;border-top:1px solid var(--line)}
+.review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+.review-card{background:var(--bg);border:1px solid #e3efe9;border-radius:var(--radius);padding:24px 22px;position:relative;transition:box-shadow .2s,transform .2s}
+.review-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.review-card .quote{font-size:2.2rem;color:#bfe0d2;line-height:1;font-family:Georgia,serif}
+.review-card p{font-size:.9rem;color:var(--ink-soft);margin:8px 0 16px;line-height:1.75}
+.review-user{display:flex;align-items:center;gap:10px}
+.review-user .avatar{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--brand),#4bb390);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem}
+.review-user strong{display:block;font-size:.88rem}
+.review-user span{font-size:.76rem;color:var(--muted)}
+
+/* ===== FAQ ===== */
+.faq{background:linear-gradient(180deg,#f2f9f5,#f6faf8);border-top:1px solid var(--line)}
+.faq-list{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+.faq-item{background:#fff;border:1px solid #e3efe9;border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;
+  padding:17px 20px;font-size:.95rem;font-weight:600;text-align:left;color:var(--ink);transition:background .2s;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .plus{font-size:1.2rem;color:var(--brand);transition:transform .25s;flex-shrink:0;line-height:1}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 20px 18px;font-size:.88rem;color:var(--ink-soft);line-height:1.8}
+
+/* ===== CTA ===== */
+.cta{background:linear-gradient(135deg,var(--brand-dark),var(--brand) 60%,#2f9b74);color:#fff;border-radius:0}
+.cta-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+.cta h2{font-size:clamp(1.3rem,2.4vw,1.75rem);font-weight:800;margin-bottom:8px}
+.cta p{color:#d8f0e7;font-size:.94rem;max-width:60ch}
+.cta .btn-light{background:#fff;color:var(--brand-dark);font-weight:700;padding:13px 28px;border-radius:11px;transition:transform .2s,box-shadow .2s;box-shadow:0 10px 24px rgba(0,0,0,.16)}
+.cta .btn-light:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(0,0,0,.22)}
+
+/* ===== 页脚 ===== */
+.site-footer{background:#14201d;color:#b8ccc5;padding:56px 0 0;font-size:.88rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;padding-bottom:40px}
+.site-footer h4{color:#fff;font-size:.95rem;font-weight:700;margin-bottom:14px}
+.site-footer .logo{color:#fff;margin-bottom:12px}
+.footer-about p{line-height:1.8;color:#94aca4;font-size:.84rem}
+.footer-links li{margin-bottom:9px}
+.footer-links a{color:#a9c1b9;transition:color .2s}
+.footer-links a:hover{color:#6fd6b0}
+.footer-bottom{border-top:1px solid #26352f;padding:20px 0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:.8rem;color:#7f968e}
+.copy-toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,26px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:11px 22px;border-radius:10px;font-size:.86rem;z-index:300;
+  transition:opacity .28s,transform .28s;box-shadow:var(--shadow-lg);
+}
+.copy-toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:22px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(31,122,92,.4);opacity:0;visibility:hidden;transform:translateY(12px);
+  transition:.28s;z-index:120;
+}
+.back-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.back-top:hover{background:var(--brand-dark)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  .hero-visual{max-width:560px;margin:0 auto;width:100%}
+  .news-layout{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:26px}
+}
+@media (max-width:768px){
+  html{scroll-padding-top:66px}
+  .nav-wrap{height:62px}
+  .menu-toggle{display:flex}
+  .nav-links{
+    position:absolute;top:62px;left:0;right:0;background:#fff;flex-direction:column;
+    align-items:stretch;padding:12px 5%;gap:4px;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(27,43,40,.1);display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:11px 14px}
+  .nav-cta{text-align:center;margin-top:6px}
+  section{padding:52px 0}
+  .hero{padding:52px 0 48px}
+  .hero-stats{gap:20px}
+  .hero-stats strong{font-size:1.28rem}
+  .article-item img{width:86px;height:74px}
+  .float-card{font-size:.75rem;padding:9px 12px}
+  .fc1{left:0}
+  .fc2{right:0}
+  .cta-inner{flex-direction:column;align-items:flex-start}
+  .footer-grid{grid-template-columns:1fr}
+  .back-top{right:14px;bottom:16px;width:42px;height:42px}
+}
+@media (max-width:480px){
+  body{font-size:15px}
+  .hero-actions .btn{width:100%;justify-content:center}
+  .grid-cards{grid-template-columns:1fr}
+  .article-item{flex-direction:column}
+  .article-item img{width:100%;height:150px}
+  .filter-bar .chip{font-size:.8rem;padding:7px 13px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="绿色破解软件论坛 首页">
+      <span class="dot" aria-hidden="true">绿</span>绿色破解软件论坛
+    </a>
+    <nav aria-label="主导航">
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#resources">资源推荐</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#news">资讯解析</a></li>
+        <li><a href="#reviews">会员点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join" class="nav-cta">加入社区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">● 绿色安全 · 资源稳定 · 社区共建</span>
+        <h1 id="hero-title">绿色破解软件论坛：<em>软件资源交流</em>与破解补丁分享的安心社区</h1>
+        <p class="lead">这里汇聚软件爱好者长期沉淀的绿色软件资源、安装经验与补丁说明。我们坚持资源可溯源、安装可复现、交流有回应的原则，让每一次下载和安装都更清晰、更从容。</p>
+        <div class="hero-actions">
+          <a href="#resources" class="btn btn-primary">浏览资源推荐 →</a>
+          <a href="#guide" class="btn btn-ghost">查看安装指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12,800+</strong><span>累计资源收录</span></div>
+          <div><strong>46,000+</strong><span>注册交流会员</span></div>
+          <div><strong>98.6%</strong><span>资源可复现率</span></div>
+          <div><strong>9 年</strong><span>社区持续运营</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=70" alt="绿色破解软件论坛资源交流场景中的电脑与软件界面" loading="eager" width="900" height="675">
+        <div class="float-card fc1"><span class="ic" aria-hidden="true">✓</span><span>资源已通过基础校验</span></div>
+        <div class="float-card fc2"><span class="ic" aria-hidden="true">★</span><span>本周新增 128 条资源</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资源推荐 -->
+  <section id="resources" aria-labelledby="res-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Resource Hub</span>
+        <h2 id="res-title">精选软件资源与补丁分享</h2>
+        <p>按类型浏览社区近期讨论度较高的软件资源条目，支持关键词搜索与标签筛选。每一条资源都附有版本说明、适配系统与安装要点，方便你快速判断是否适合自己的使用场景。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="资源筛选工具">
+        <div class="search-box">
+          <span class="mag" aria-hidden="true">⌕</span>
+          <label for="searchInput" class="sr-only">搜索软件资源</label>
+          <input type="search" id="searchInput" placeholder="搜索软件名称、用途或版本关键词…" autocomplete="off">
+        </div>
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="系统工具">系统工具</button>
+        <button class="chip" data-filter="办公效率">办公效率</button>
+        <button class="chip" data-filter="图形设计">图形设计</button>
+        <button class="chip" data-filter="安全维护">安全维护</button>
+      </div>
+
+      <div class="grid-cards" id="resGrid">
+        <article class="res-card" data-cat="系统工具" data-keywords="系统优化 清理 绿色版 工具箱">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=640&q=70" alt="系统工具绿色版资源界面展示" loading="lazy" width="640" height="400">
+            <span class="badge">系统工具</span>
+          </div>
+          <div class="res-body">
+            <h3><a href="#resources">轻量系统优化工具箱 绿色版</a></h3>
+            <p>免安装即开即用，集成启动项管理、垃圾清理与进程查看，适合日常维护老旧笔记本。</p>
+            <div class="res-meta"><span>更新于 2026-11-28</span>
+              <button class="like-btn" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="cnt">326</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res-card" data-cat="办公效率" data-keywords="文档 转换 办公 效率 绿色软件">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=640&q=70" alt="办公效率软件文档处理界面" loading="lazy" width="640" height="400">
+            <span class="badge">办公效率</span>
+          </div>
+          <div class="res-body">
+            <h3><a href="#resources">全能文档转换器 便携版</a></h3>
+            <p>支持批量格式互转与 OCR 识别，界面简洁无捆绑，适合经常处理合同与报表的办公人群。</p>
+            <div class="res-meta"><span>更新于 2026-11-25</span>
+              <button class="like-btn" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="cnt">512</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res-card" data-cat="图形设计" data-keywords="图像处理 设计 素材 绿色版 补丁">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=640&q=70" alt="图形设计软件绿色版界面预览" loading="lazy" width="640" height="400">
+            <span class="badge">图形设计</span>
+          </div>
+          <div class="res-body">
+            <h3><a href="#resources">图像处理辅助套装 社区版</a></h3>
+            <p>含批量水印、尺寸压缩与格式转换模块，适合自媒体作者快速处理配图素材。</p>
+            <div class="res-meta"><span>更新于 2026-11-22</span>
+              <button class="like-btn" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="cnt">289</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res-card" data-cat="安全维护" data-keywords="安全 查杀 漏洞 检测 绿色软件">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=640&q=70" alt="软件安全检测工具的资源说明配图" loading="lazy" width="640" height="400">
+            <span class="badge">安全维护</span>
+          </div>
+          <div class="res-body">
+            <h3><a href="#resources">文件完整性校验助手</a></h3>
+            <p>提供哈希校验与签名比对，帮助用户在安装补丁前确认文件未被二次修改。</p>
+            <div class="res-meta"><span>更新于 2026-11-19</span>
+              <button class="like-btn" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="cnt">407</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res-card" data-cat="系统工具" data-keywords="驱动 硬件 检测 绿色 便携">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1591405351990-4726e331f141?auto=format&fit=crop&w=640&q=70" alt="硬件检测与驱动管理绿色软件界面" loading="lazy" width="640" height="400">
+            <span class="badge">系统工具</span>
+          </div>
+          <div class="res-body">
+            <h3><a href="#resources">硬件信息速查工具</a></h3>
+            <p>快速读取主板、内存与硬盘信息，生成可分享的硬件报告，适合二手设备验机场景。</p>
+            <div class="res-meta"><span>更新于 2026-11-15</span>
+              <button class="like-btn" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="cnt">198</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res-card" data-cat="办公效率" data-keywords="笔记 知识库 本地 绿色软件 效率">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=640&q=70" alt="本地笔记与知识库管理软件界面" loading="lazy" width="640" height="400">
+            <span class="badge">办公效率</span>
+          </div>
+          <div class="res-body">
+            <h3><a href="#resources">本地知识库笔记工具</a></h3>
+            <p>数据完全存储于本地，支持双向链接与标签体系，适合需要长期积累资料的研究者。</p>
+            <div class="res-meta"><span>更新于 2026-11-12</span>
+              <button class="like-btn" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="cnt">355</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip">没有找到匹配的资源条目，换个关键词或切换标签试试。</div>
+    </div>
+  </section>
+
+  <!-- 使用指南 -->
+  <section id="guide" class="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Guide</span>
+        <h2 id="guide-title">四步完成一次规范的资源安装</h2>
+        <p>社区推荐的做法是先核对、再备份、后安装、最后验证。遵循这套流程，可以明显降低误装与版本冲突的概率。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>核对版本信息</h3>
+          <p>下载前先确认资源条目中的版本号、适配系统与更新时间，避免拿到与本机环境不匹配的旧版本。</p>
+        </div>
+        <div class="step">
+          <h3>备份原有配置</h3>
+          <p>将原软件的配置目录与重要数据做一次完整备份，出现问题时可快速回退到可用状态。</p>
+        </div>
+        <div class="step">
+          <h3>按说明执行安装</h3>
+          <p>严格依照资源附带的步骤操作，不要随意跳过校验环节，也不要混用不同来源的补丁文件。</p>
+        </div>
+        <div class="step">
+          <h3>验证运行效果</h3>
+          <p>启动后检查核心功能是否正常，确认无异常弹窗与后台进程，再决定是否长期保留。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯解析 -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Insight</span>
+        <h2 id="news-title">软件资源资讯与社区解析</h2>
+        <p>我们定期整理与软件资源、补丁使用和绿色版工具相关的观察，帮助会员理解版本变化背后的原因。</p>
+      </div>
+      <div class="news-layout">
+        <div class="article-list">
+          <article class="article-item">
+            <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=300&q=70" alt="绿色软件版本更新与代码审查相关配图" loading="lazy" width="300" height="220">
+            <div>
+              <h3><a href="#news">绿色版软件为何更受老设备用户欢迎</a></h3>
+              <p>免安装、体积小、配置集中是绿色版软件的三项主要优势。对硬盘空间紧张的老笔记本而言，绿色软件资源往往能明显缩短启动时间。</p>
+              <span class="date">2026-11-30 · 社区观察</span>
+            </div>
+          </article>
+          <article class="article-item">
+            <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=300&q=70" alt="补丁文件校验与安全提示相关配图" loading="lazy" width="300" height="220">
+            <div>
+              <h3><a href="#news">补丁分享中的哈希校验为什么重要</a></h3>
+              <p>文件在传输过程中可能被改写，哈希值能快速判断补丁是否与原始版本一致，是社区推荐的基础自检手段。</p>
+              <span class="date">2026-11-26 · 使用解析</span>
+            </div>
+          </article>
+          <article class="article-item">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=300&q=70" alt="软件资源归档与检索系统界面配图" loading="lazy" width="300" height="220">
+            <div>
+              <h3><a href="#news">资源归档体系如何帮助快速检索</a></h3>
+              <p>按用途、版本与适配系统三层归档，可以让会员在几分钟内定位到需要的软件资源，减少重复提问。</p>
+              <span class="date">2026-11-21 · 站务笔记</span>
+            </div>
+          </article>
+          <article class="article-item">
+            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=300&q=70" alt="软件运行环境与兼容性测试相关配图" loading="lazy" width="300" height="220">
+            <div>
+              <h3><a href="#news">兼容性测试清单：安装前先看这几项</a></h3>
+              <p>系统版本、运行库依赖、权限设置与杀毒软件策略是影响安装成功率的四个关键因素，提前核对能省下大量时间。</p>
+              <span class="date">2026-11-17 · 实用清单</span>
+            </div>
+          </article>
+        </div>
+        <aside class="side-panel" aria-label="热门话题与标签">
+          <h3>本周热门话题</h3>
+          <ul class="hot-list">
+            <li><span class="no">1</span><a href="#resources">轻量工具在老笔记本上的表现实测</a></li>
+            <li><span class="no">2</span><a href="#resources">文档批量转换的正确参数设置</a></li>
+            <li><span class="no">3</span><a href="#guide">安装前备份配置的三种方式</a></li>
+            <li><span class="no">4</span><a href="#news">补丁版本回退的注意事项</a></li>
+            <li><span class="no">5</span><a href="#faq">资源失效时如何反馈处理</a></li>
+          </ul>
+          <h3 style="margin-top:22px">热门标签</h3>
+          <div class="tag-cloud">
+            <span>绿色软件</span><span>软件资源</span><span>补丁分享</span>
+            <span>系统工具</span><span>办公效率</span><span>安装教程</span>
+            <span>版本校验</span><span>便携版</span>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 会员点评 -->
+  <section id="reviews" class="reviews" aria-labelledby="rev-title">
+    <div class="container">
+      <div class="section-head center">
+        <span class="kicker">Voices</span>
+        <h2 id="rev-title">会员怎么评价这个社区</h2>
+        <p>来自长期参与资源整理与使用反馈的会员声音，记录真实的交流体验。</p>
+      </div>
+      <div class="review-grid">
+        <div class="review-card">
+          <div class="quote" aria-hidden="true">“</div>
+          <p>资源条目的版本说明写得很细，连运行库依赖都标出来了。按步骤装下来一次成功，省去了到处翻帖子的时间。</p>
+          <div class="review-user">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div><strong>林工</strong><span>系统运维 · 加入 4 年</span></div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="quote" aria-hidden="true">“</div>
+          <p>最喜欢的是社区对补丁校验的强调，每次下载都会提醒核对哈希值。这种克制的氛围在同类论坛里并不常见。</p>
+          <div class="review-user">
+            <span class="avatar" aria-hidden="true">周</span>
+            <div><strong>周末上线</strong><span>独立开发者 · 加入 3 年</span></div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="quote" aria-hidden="true">“</div>
+          <p>作为设计从业者，图形类资源帮我解决了不少批量处理素材的麻烦。提问后回复也很快，能感受到大家在认真维护。</p>
+          <div class="review-user">
+            <span class="avatar" aria-hidden="true">许</span>
+            <div><strong>许一叶</strong><span>视觉设计 · 加入 2 年</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head center">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">常见问题解答</h2>
+        <p>关于资源浏览、安装与社区交流，这里汇总了会员最常提出的问题。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">资源条目中的版本说明应该怎么看？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>优先查看版本号、适配系统与更新时间三项。若你的系统版本较新，建议选择近期更新的条目；若设备较老，则关注对运行库依赖较少的便携版本，并按说明逐步验证功能。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">安装补丁前需要做哪些准备？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先备份原软件的配置目录与重要数据，再核对补丁文件哈希值，最后关闭可能干扰写入的安全软件策略。三步准备完成后再执行安装，出现问题的概率会显著降低。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">发现资源失效或描述有误怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可在对应条目的讨论区留言，注明具体现象与你的系统环境。社区维护者会定期汇总处理，并在条目说明中同步更新修正信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">论坛的资源分类是如何组织的？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>目前按系统工具、办公效率、图形设计与安全维护四大类归档，每类下再按用途与适配系统细分。搜索框支持软件名称与用途关键词组合检索，配合标签筛选可以更快定位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">普通会员可以参与资源整理吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。会员可通过投稿入口提交资源说明与使用记录，经维护者核对后归档展示。社区鼓励附上实测环境与注意事项，让条目信息更加完整可信。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / 加入社区 -->
+  <section id="join" class="cta" aria-labelledby="join-title">
+    <div class="container cta-inner">
+      <div>
+        <h2 id="join-title">加入绿色破解软件论坛，一起完善软件资源库</h2>
+        <p>分享你的安装经验、提交实测记录、参与补丁校验讨论。让每一条资源都更清晰、更可复现、更容易被后来者用上。</p>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a href="#resources" class="btn btn-light">立即浏览资源</a>
+        <button class="btn btn-light" id="copyBtn" style="background:#e9f7f1;color:var(--brand-dark);box-shadow:none">复制社区链接</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <div class="logo"><span class="dot" aria-hidden="true">绿</span>绿色破解软件论坛</div>
+        <p>专注绿色软件资源交流与破解补丁分享的社区，坚持资源可溯源、说明可复现、交流有回应。所有内容仅用于技术交流与学习参考。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul class="footer-links">
+          <li><a href="#resources">资源推荐</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#news">资讯解析</a></li>
+          <li><a href="#reviews">会员点评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>资源分类</h4>
+        <ul class="footer-links">
+          <li><a href="#resources">系统工具</a></li>
+          <li><a href="#resources">办公效率</a></li>
+          <li><a href="#resources">图形设计</a></li>
+          <li><a href="#resources">安全维护</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区帮助</h4>
+        <ul class="footer-links">
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">加入社区</a></li>
+          <li><a href="#guide">安装流程</a></li>
+          <li><a href="#news">站务笔记</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 绿色破解软件论坛 · 软件资源交流社区</span>
+      <span>本页内容仅用于技术交流，请在符合当地规定的前提下使用软件资源。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="copy-toast" id="copyToast" role="status" aria-live="polite">链接已复制到剪贴板</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "绿色破解软件论坛",
+  "alternateName": "软件资源交流社区",
+  "url": "https://www.lvsesoft-forum.example/",
+  "description": "绿色破解软件论坛，专注绿色软件资源交流与破解补丁分享，提供软件评测、安装教程与常见问题解答。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.lvsesoft-forum.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "绿色破解软件论坛",
+    "foundingDate": "2017",
+    "slogan": "资源可溯源，交流有回应"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && navLinks.classList.contains('open')){
+      navLinks.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* 资源搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#resGrid .res-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent;
+      var matchCat = (activeFilter === 'all' || cat === activeFilter);
+      var matchQ = !q || kw.toLowerCase().indexOf(q) !== -1;
+      var show = matchCat && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var cntEl = btn.querySelector('.cnt');
+      var num = parseInt(cntEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      cntEl.textContent = liked ? num + 1 : Math.max(0, num - 1);
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          other.querySelector('.faq-a').style.maxHeight = '0px';
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      }else{
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 复制链接 Toast */
+  var toast = document.getElementById('copyToast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var link = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){
+        showToast('社区链接已复制，欢迎分享给朋友');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var tmp = document.createElement('textarea');
+      tmp.value = link;
+      document.body.appendChild(tmp);
+      tmp.select();
+      try{ document.execCommand('copy'); showToast('社区链接已复制，欢迎分享给朋友'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* FAQ 窗口尺寸变化时重算高度 */
+  window.addEventListener('resize', function(){
+    document.querySelectorAll('.faq-item.open .faq-a').forEach(function(a){
+      a.style.maxHeight = a.scrollHeight + 'px';
+    });
+  });
+})();
+</script>
+</body>
+        </html>
